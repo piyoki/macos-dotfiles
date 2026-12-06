@@ -11,10 +11,12 @@
   path = ~/.gitconfigs/.gitconfig.personal
 
 [includeIf "gitdir:~/Workspace/private/"] # include for all .git projects under $HOME/Workspace/private/
-  path = ~/.gitconfigs/.gitconfig.personal
+  # path = ~/.gitconfigs/.gitconfig.personal
+  path = ~/.gitconfigs/.gitconfig.agent
 
 [includeIf "gitdir:~/Workspace/personal/"] # include for all .git projects under $HOME/Workspace/personal/
-  path = ~/.gitconfigs/.gitconfig.personal
+  # path = ~/.gitconfigs/.gitconfig.personal
+  path = ~/.gitconfigs/.gitconfig.agent
 
 [includeIf "gitdir:~/.local/share/"] # include for all .git projects under $HOME/.local/share/
   path = ~/.gitconfigs/.gitconfig.personal

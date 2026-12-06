@@ -1,10 +1,12 @@
 [user]
   name = kev
   email = 31861128+piyoki@users.noreply.github.com
-  signingkey = 03F0DA2F40D284FCB33A182A72342911D7967CEB
+  # signingkey = 03F0DA2F40D284FCB33A182A72342911D7967CEB
+  signingkey = 07D71904A94D1907254E01EF011E9487A83510EB
 
 [core]
-  sshCommand = "ssh -i ~/.ssh/id_rsa_yubikey.pub -o IdentitiesOnly=yes"
+  # sshCommand = "ssh -i ~/.ssh/id_rsa_yubikey_03F0DA2F40D284FCB33A182A72342911D7967CEB.pub -o IdentitiesOnly=yes"
+  sshCommand = "ssh -i ~/.ssh/id_rsa_yubikey_07D71904A94D1907254E01EF011E9487A83510EB.pub -o IdentitiesOnly=yes"
 
 [commit]
   gpgSign = true
